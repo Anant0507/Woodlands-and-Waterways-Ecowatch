@@ -1,0 +1,321 @@
+Date,Association,Lake,Site_Name,Latitude,Longitude,Depth_In_Metres,Air_Temp,Air_Moisture,Cloud_Cover,Weather_Last_24H,Water_Surface,Conductivity_Us_Cm,Chlorine,Ph_Meter,Total_Hardness,Alkalinity,Secchi_Depth,Color_Disc,Total_Kjeldahl_Nitrogen,Ammonia,Nitrate,Sulfate,Total_Phosphorus_1,Total_Phosphorus_2,Average_Total_Phosphorus,Month,Season
+19-Jul-24,HARCOURTPARK_LAKE,Allen,ALEN_WQ_01,45.122057,-78.248768,26.2,18.7,dry,clear,sunny,rippled,61.3,0,8.4,0,60,4.65,yellow/brown,0.39,0.0108,0.02,3.11,0.0041,0.0042,0.00415,7,spring
+01-Oct-24,HARCOURTPARK_LAKE,Allen,ALEN-WQ-01,45.122057,-78.248768,28.7,18.4,dry,partial,overcast,rippled,61.5,0,7.96,0,40,5,blue/green,0.371,0.0055,0.02,3.44,0.0046,0.0115,0.00805,10,fall
+30-Jan-25,HARCOURTPARK_LAKE,Allen,ALEN-WQ-01,45.122057,-78.248768,17.1,-18,dry,overcast,overcast,frozen,87.6,0,8.4,0,40,4.701439938,blue/green,0.264,0.0144,0.076,3.61,0.0089,0.0084,0.00865,1,winter
+03-Jul-25,HARCOURTPARK_LAKE,Allen,ALEN-WQ-01,45.122057,-78.248768,27.3,21,dry,partial,clear,rippled,85.3,0,8.11,0,60,4.15,yellow/brown,0.32,0.005,0.02,3,0.0044,0.0051,0.00475,7,spring
+22-Jul-22,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.1633,-78.7357,58,32,dry,partial,rain,rippled,18.8,0,8.13,0,40,3.93,yellow/brown,0.205,0.0109,0.02,2.8,0.0034,0.0034,0.0034,7,spring
+09-Jun-22,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.1633,-78.7357,47,23,dry,clear,overcast,wavy,21.4,0,7.4,0,0,5.15,blue/green,5,0.0054,0.02,2.71,0.004,0.004,0.004,6,spring
+29-Jun-23,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.1633,-78.7357,49.2,22.1,dry,clear,partial,calm,15.1,0.5,6.78,0,20,4.56,yellow/brown,0.238,0.005,0.02,2.48,0.0048,0.0048,0.0048,6,spring
+10-Mar-23,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.1633,-78.7357,50.3,18.3,dry,clear,clear,calm,26.2,0.25,8.84,0,20,6.55,yellow/brown,0.25,0.0111,0.02,2.91,0.002,0.002,0.002,3,winter
+29-May-24,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.16081,-78.716778,58.7,17,dry,clear,rain,rippled,19.5,0,7.6,0,40,5.45,yellow/brown,0.268,0.0076,0.026,2,0.004,0.0042,0.0041,5,spring
+24-Sep-24,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.16081,-78.716778,48.6,14.9,drizzle,overcast,rain,wavy,26.8,0,7.73,0,40,4.8,blue/green,0.212,0.0119,0.02,2.72,0.0035,0.0044,0.00395,9,fall
+02-Jun-25,HAWKHALLS_LAKE,Big Hawk,BHAW_WQ_01,45.1633,-78.7357,57.7,21,dry,clear,clear,rippled,14.4,0,7.25,0,60,4.5,yellow/brown,0.172,0.005,0.048,2.35,0.0028,0.0032,0.003,6,spring
+30-Jan-25,HARCOURTPARK_LAKE,Big Straggle,STGL-WQ-01,45.119701,-78.194813,19.9,-8,dry,overcast,overcast,frozen,91.3,0,8.53,0,60,4.740911362,blue/green,0.431,0.0451,0.028,3.69,0.0113,0.014,0.01265,1,winter
+23-Jul-24,BOB_LAKE,Bob,BOBL-WQ-01,44.915948,-78.787557,62.1,22.6,dry,clear,clear,calm,39.5,0,8.19,0,40,5.1,yellow/brown,0.27,0.005,0.02,2.28,0.0028,0.0025,0.00265,7,spring
+23-Jul-24,BOB_LAKE,Bob,BOBL-WQ-02,44.907262,-78.774812,30.7,23.4,dry,clear,clear,calm,30.9,0,7.98,0,70,5.1,yellow/brown,0.237,0.005,0.02,2.26,0.0022,0.0023,0.00225,7,spring
+03-Sep-24,BOB_LAKE,Bob,BOBL-WQ-01,44.91466,-78.78398,61.8,18.4,dry,clear,clear,rippled,40.1,0,8.8,0,80,4.175,yellow/brown,0.338,0.0271,0.02,2.37,0.0069,0.0044,0.00565,9,fall
+03-Sep-24,BOB_LAKE,Bob,BOBL-WQ-02,44.90886,-78.77561,30.2,18.1,dry,clear,clear,rippled,40.4,0,8.9,0,60,4.1,yellow/brown,0.263,0.0117,0.02,2.2,0.0041,0.0037,0.0039,9,fall
+14-Mar-25,BOB_LAKE,Bob,BOBL-WQ-02,44.90886,-78.77561,30.1,-2,dry,clear,clear,frozen,44,0,7.85,0,40,4.884700121,yellow/brown,0.299,0.0277,0.12,2.56,0.00599,0.0092,0.007595,3,winter
+19-Jun-25,BOB_LAKE,Bob,BOBL-WQ-01,44.91466,-78.78398,62.8,20,damp,overcast,drizzle,rippled,72.1,0,8.32,0,20,4.8,yellow/brown,0.268,0.0129,0.02,2.27,0.0066,0.005,0.0058,6,spring
+19-Jun-25,BOB_LAKE,Bob,BOBL-WQ-02,44.90886,-78.77561,30.6,22,drizzle,overcast,rain,rippled,74.5,0,8.18,0,30,4.75,yellow/brown,0.221,0.0065,0.02,2.45,0.0048,0.0044,0.0046,6,spring
+17-Jun-24,BOSHKUNG_LAKE,Boshkung,BOSH_WQ_01,45.066688,-78.731267,39.7,19.4,damp,partial,rain,rippled,61.5,0,7.85,0,60,5.8,blue/green,0.221,0.0059,0.02,3.47,0.0049,0.0046,0.00475,6,spring
+17-Jun-24,BOSHKUNG_LAKE,Boshkung,BOSH_WQ_02,45.055077,-78.725694,66.2,24.7,damp,partial,rain,rippled,59.2,0,7.76,0,40,5.5,blue/green,0.226,0.0089,0.02,3.27,0.0037,0.004,0.00385,6,spring
+16-Sep-24,BOSHKUNG_LAKE,Boshkung,BOSH_WQ_01,45.06725,-78.73083,54,20.5,dry,clear,sunny,calm,52.6,0,8.71,0,36,5.45,yellow/brown,0.247,0.0095,0.02,3.23,0.0046,0.0045,0.00455,9,fall
+16-Sep-24,BOSHKUNG_LAKE,Boshkung,BOSH_WQ_02,45.05388,-78.72633,55,21.2,dry,clear,sunny,calm,53.5,0,7.98,0,40,6.55,yellow/brown,0.225,0.012,0.02,3.15,0.0104,0.0052,0.0078,9,fall
+03-Jun-25,BOSHKUNG_LAKE,Boshkung,BOSH-WQ-01,45.06725,-78.73083,60.8,19,dry,clear,clear,calm,37.7,0,7.74,0,20,3.92,yellow/brown,0.242,0.0093,0.044,3.16,0.0038,0.003,0.0034,6,spring
+03-Jun-25,BOSHKUNG_LAKE,Boshkung,BOSH-WQ-02,45.05388,-78.72633,47,21,dry,partial,clear,rippled,37.1,0,7.72,0,40,4.65,yellow/brown,0.256,0.0193,0.045,3.17,0.004,0.0044,0.0042,6,spring
+08-May-22,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03582,-78.25951,15.8,26,dry,partial,rain,rippled,81.3,0.5,8.21,0,40,4,yellow/brown,0.373,0.0059,0.02,3.89,0.0059,0.0059,0.0059,5,spring
+15-Sep-22,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03571,-78.25795,18.1,22.2,damp,clear,overcast,rippled,92.5,0,8.08,0,60,6.175,yellow/brown,0.318,0.005,0.02,4.19,0.0077,0.0077,0.0077,9,fall
+18-May-23,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03567,-78.25957,17.2,15.1,dry,clear,overcast,calm,72.1,0.5,8.64,100,110,3.85,yellow/brown,0.316,0.0056,0.02,4.21,0.0067,0.0067,0.0067,5,spring
+21-Sep-23,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03582,-78.25951,18.6,21.9,dry,clear,clear,calm,77.2,0.25,8.37,0,60,3.65,yellow/brown,0.36,0.0082,0.02,3.88,0.0061,0.0061,0.0061,9,fall
+06-Feb-24,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03656,-78.25861,18.2,17.9,damp,overcast,overcast,calm,78.2,0,8.17,0,80,2.8,yellow/brown,0.31,0.0097,0.02,4.16,0.0065,0.0067,0.0066,2,winter
+19-Sep-24,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03582,-78.25951,17.2,16.9,dry,clear,sunny,calm,101,0,8.61,0,80,4,yellow/brown,0.558,0.0293,0.02,3.85,0.006,0.0067,0.00635,9,fall
+28-Jan-25,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03585,-78.25951,16.6,-15,dry,clear,snow,calm,97.6,0,8.49,0,60,4.69439147,yellow/brown,0.415,0.0144,0.058,4.13,0.0118,0.0104,0.0111,1,winter
+15-May-25,CEDAR_LAKE,Cedar,CEDA-WQ-01,45.03585,-78.25951,18.4,19,damp,overcast,rain,rippled,95,0,7.67,0,100,3.4,yellow/brown,0.363,0.0067,0.02,4,0.0065,0.0053,0.0059,5,spring
+06-Aug-24,DAVIS_LAKE,Davis,DAVI-WQ-01,44.790879,-78.709444,27.5,22.2,dry,overcast,drizzle,rippled,105.6,0,8.6,0,80,4.5,blue/green,0.314,0.0165,0.02,2.6,0.0036,0.0039,0.00375,8,spring
+05-Oct-24,DAVIS_LAKE,Davis,DAVI-WQ-01,44.790879,-78.709444,28.3,15.2,dry,clear,dry,calm,96.1,0,8.05,0,70,6.15,yellow/brown,0.687,0.0127,0.02,2.76,0.0042,0.0057,0.00495,10,fall
+02-Jul-25,DAVIS_LAKE,Davis,DAVI-WQ-01,44.790879,-78.709444,24.5,23,dry,clear,rain,rippled,83.8,0,8.37,0,80,4.75,yellow/brown,0.318,0.005,0.02,2.38,0.0141,0.0041,0.0091,7,spring
+27-Jul-22,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06361,-78.41077,42,22,dry,partial,sunny,calm,72.5,0.075,8.39,0,40,4.86,yellow/brown,0.276,0.005,0.02,3,0.0031,0.0031,0.0031,7,spring
+27-Jul-22,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08611,-78.40984,38,22.3,dry,partial,sunny,rippled,72.8,0.5,8.56,0,40,4.86,yellow/brown,0.226,0.005,0.02,2.91,0.0036,0.0036,0.0036,7,spring
+09-Aug-22,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06361,-78.41077,39.1,20.5,dry,clear,dry,calm,53.5,0.5,7.91,0,40,5.15,yellow/brown,0.195,0.0077,0.02,3.01,0.0074,0.0074,0.0074,8,spring
+09-Aug-22,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08615,-78.41989,44.2,24.3,dry,clear,dry,calm,54.2,1,7.83,0,40,4.48,yellow/brown,0.179,0.0092,0.02,2.87,0.0046,0.0046,0.0046,8,spring
+16-Jun-23,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08534,-78.41095,37.4,20.3,dry,partial,windy,rippled,44.1,0.25,8.06,0,40,3.725,yellow/brown,0.251,0.0103,0.024,3.56,0.002,0.002,0.002,6,spring
+16-Jun-23,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06114,-78.41461,45.9,24.2,dry,partial,windy,rippled,44.7,0.5,8.21,0,40,3.66,yellow/brown,0.221,0.005,0.02,3.7,0.0028,0.0028,0.0028,6,spring
+09-Feb-23,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06114,-78.41461,41.3,24.1,dry,overcast,sunny,wavy,46.7,0.25,7.86,30,60,4.375,blue/green,0.249,0.008,0.069,3.21,0.003,0.003,0.003,2,winter
+09-Feb-23,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08622,-78.40958,37.5,22.6,dry,overcast,sunny,wavy,46.4,0,8.03,0,60,4.05,blue/green,0.228,0.0089,0.02,2.73,0.003,0.003,0.003,2,winter
+03-Apr-24,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08622,-78.40958,38.1,5.8,dry,overcast,snow,frozen,45.3,0.5,7.64,0,20,4.997475618,yellow/brown,0.222,0.0348,0.08,2.41,0.0061,0.0061,0.0061,4,winter
+07-Jul-24,DRAG_SPRUCE,Drag,DRAG_WQ_01,45.0703,-78.40895,43.6,14,drizzle,overcast,rain,wavy,60,0,7.92,0,40,4.25,yellow/brown,0.261,0.005,0.02,2.87,0.0036,0.0039,0.00375,7,spring
+07-Jul-24,DRAG_SPRUCE,Drag,DRAG_WQ_02,45.08753,-78.40659,39.4,14,drizzle,overcast,rain,rippled,60.5,0,7.97,0,40,4.4,yellow/brown,0.282,0.005,0.02,3.01,0.0039,0.0046,0.00425,7,spring
+09-Jul-24,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08611,-78.40984,35.1,10.1,drizzle,overcast,rain,rippled,66.5,0,8.95,0,60,3.7,yellow/brown,0.232,0.005,0.02,2.85,0.0034,0.004,0.0037,7,spring
+09-Jul-24,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06361,-78.41077,38.3,10.1,drizzle,overcast,rain,rippled,63.6,0,8.88,0,60,3.7,yellow/brown,0.239,0.011,0.02,2.73,0.0034,0.0043,0.00385,7,spring
+03-Jan-25,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.06361,-78.41077,37.3,-12,dry,overcast,windy,calm,33.9,0,8.06,0,60,4.986198068,yellow/brown,0.25,0.0068,0.09,3.09,0.0062,0.007,0.0066,1,winter
+21-Jun-25,DRAG_SPRUCE,Drag,DRAG-WQ-01,45.0703,-78.40895,45.6,17,dry,partial,clear,calm,90.2,0,8.14,0,40,4.89,yellow/brown,0.229,0.0055,0.024,2.87,0.0039,0.0047,0.0043,6,spring
+21-Jun-25,DRAG_SPRUCE,Drag,DRAG-WQ-02,45.08611,-78.40984,37.4,17,dry,partial,clear,wavy,90.4,0,8.61,0,60,4.5,yellow/brown,0.216,0.005,0.022,2.86,0.0032,0.004,0.0036,6,spring
+24-Jun-24,MOORE_EASTMOORE,East Moore,Moor_WQ_02,44.7891,-78.795427,20.3,21.8,dry,clear,rain,rippled,141.9,0,7.08,0,70,4.4,blue/green,0.326,0.005,0.02,4.34,0.0072,0.0051,0.00615,6,spring
+18-Oct-24,MOORE_EASTMOORE,East Moore,MOOR-WQ-02,44.79922,-78.79586,20.3,8.6,dry,clear,clear,calm,137.8,0,8.47,0,60,6.15,blue/green,0.298,0.0271,0.049,7.25,0.0082,0.0058,0.007,10,fall
+21-Feb-25,MOORE_EASTMOORE,East Moore,MOOR-WQ-02,44.79922,-78.79586,18.8,14.43333333,dry,clear,snow,calm,93.7,0,8.34,0,60,4.725404732,blue/green,0.297,0.024,0.078,5.16,0.0106,0.0106,0.0106,2,winter
+26-May-25,MOORE_EASTMOORE,East Moore,MOOR-WQ-01,44.79478,-78.80653,20.3,12.9,dry,clear,rain,calm,97.6,0,7.02,0,60,6.1,blue/green,0.256,0.0057,0.053,3.52,0.0055,0.005,0.00525,5,spring
+05-Jul-24,FARQUHAR_LAKE,Farquhar,FARQ-WQ-01,45.075158,-78.216743,48.2,20.4,damp,clear,clear,wavy,74.3,0,8.43,0,60,6.75,blue/green,0.241,0.005,0.02,4.55,0.0038,0.0046,0.0042,7,spring
+05-Jul-24,FARQUHAR_LAKE,Farquhar,FARQ-WQ-02,45.083128,-78.207782,37.9,24.4,dry,clear,clear,wavy,78.3,0,8.22,0,70,7,blue/green,0.226,0.005,0.02,4.53,0.0039,0.0037,0.0038,7,spring
+27-Sep-24,FARQUHAR_LAKE,Farquhar,FARQ-WQ-01,45.075158,-78.216743,42.6,17.2,dry,clear,sunny,calm,69.1,0,8.01,0,80,8.43,yellow/brown,0.246,0.0073,0.02,4.75,0.0041,0.0045,0.0043,9,fall
+27-Sep-24,FARQUHAR_LAKE,Farquhar,FARQ-WQ-02,45.083128,-78.207782,38,17.3,dry,clear,sunny,rippled,69,0,8,0,80,8.1,yellow/brown,0.254,0.0079,0.02,4.61,0.0043,0.0052,0.00475,9,fall
+14-Jun-25,FARQUHAR_LAKE,Farquhar,FARQ-WQ-01,45.075158,-78.216743,40.8,19.825,dry,clear,overcast,rippled,201,0,8.3,0,100,7.6,yellow/brown,0.293,0.0058,0.02,4.39,0.0045,0.0045,0.0045,6,spring
+14-Jun-25,FARQUHAR_LAKE,Farquhar,FARQ-WQ-02,45.083128,-78.207782,29.2,19.825,dry,clear,overcast,rippled,186.7,0,8.42,0,60,6.55,blue/green,0.246,0.009,0.02,4.34,0.0045,0.0044,0.00445,6,spring
+24-Jul-25,FORTESCUE_LAKE,Fortescue,FORT-WQ-01,44.8391,-78.44387,28,29,damp,partial,rain,rippled,176.9,0,8.22,0,120,5.15,yellow/brown,0.314617485,0.011609785,0.038124847,3.23757362,0.005170853,0.005278558,0.005224706,7,spring
+24-Jul-25,FORTESCUE_LAKE,Fortescue,FORT-WQ-02,44.8342,-78.4315,21.5,30,damp,partial,rain,calm,191.7,0,7.65,0,120,5.45,yellow/brown,0.314617485,0.011609785,0.038124847,3.23757362,0.005170853,0.005278558,0.005224706,7,spring
+12-Jul-24,GLAMOR_LAKE,Glamor,GLAM_WQ_01,44.966788,-78.373702,18.8,24.2,dry,clear,rain,calm,104.1,0.131336322,8.63,0,60,4.8,yellow/brown,0.38,0.0059,0.02,3.54,0.0054,0.0053,0.00535,7,spring
+26-Sep-24,GLAMOR_LAKE,Glamor,GLAM_WQ_01,44.96604,-78.36784,18.9,18.1,damp,overcast,partial,rippled,115.2,0.131336322,8.03,0,60,5.95,yellow/brown,0.32,0.0188,0.02,3.42,0.0055,0.0059,0.0057,9,fall
+21-Feb-25,GLAMOR_LAKE,Glamor,GLAM_WQ-01,44.966788,-78.373702,15.8,-18,dry,clear,clear,frozen,75,0.131336322,8.55,0,60,4.68311392,yellow/brown,0.327,0.009,0.064,3.62,0.007,0.0072,0.0071,2,winter
+27-May-25,GLAMOR_LAKE,Glamor,GLAM-WQ-01,44.966788,-78.373702,17.4,18,dry,clear,clear,calm,75.6,0.131336322,8.11,0,80,5.95,yellow/brown,0.296,0.0185,0.023,3.33,0.0043,0.005,0.00465,5,spring
+07-Feb-24,GOODERHAM_LAKE,Gooderham,GOOD-WQ-01,44.912016,-78.388532,19.7,19,dry,clear,sunny,calm,108.3,0,7.66,0,70,4.75,yellow/brown,0.318,0.005,0.02,3.15,0.0041,0.0052,0.00465,2,winter
+07-Feb-24,GOODERHAM_LAKE,Gooderham,GOOD-WQ-02,44.91206,-78.379859,18.9,20,dry,partial,sunny,rippled,109.9,0,7.52,0,90,4,yellow/brown,0.324,0.005,0.02,2.96,0.0056,0.0051,0.00535,2,winter
+29-Sep-24,GOODERHAM_LAKE,Gooderham,GOOD-WQ-01,44.912016,-78.388532,17.6,17.8,dry,partial,rain,rippled,121.7,0,7.68,0,90,5.4,yellow/brown,0.355,0.0197,0.02,2.94,0.0058,0.0107,0.00825,9,fall
+14-Feb-25,GOODERHAM_LAKE,Gooderham,GOOD-WQ-02,44.91206,-78.379859,18.6,-18,dry,clear,snow,frozen,89,0,7.96,0,50,4.722585344,yellow/brown,0.362,0.0288,0.072,3.75,0.0058,0.006,0.0059,2,winter
+23-Jun-25,GOODERHAM_LAKE,Gooderham,GOOD-WQ-01,44.912016,-78.388532,19.9,26,damp,clear,sunny,rippled,220,0,8.3,0,100,3.1,yellow/brown,0.345,0.005,0.02,2.86,0.0053,0.0061,0.0057,6,spring
+23-Jun-25,GOODERHAM_LAKE,Gooderham,GOOD-WQ-02,44.91206,-78.379859,19.1,26,dry,partial,sunny,rippled,128.7,0,8.28,0,100,3.1,yellow/brown,0.349,0.005,0.02,2.85,0.0047,0.0054,0.00505,6,spring
+26-Jun-24,GRACE_LAKE,Grace,GRAC-WQ-01,45.074738,-78.234212,37.6,21.1,dry,partial,rain,wavy,61.2,0,7.91,0,40,3.4,yellow/brown,0.419,0.0067,0.02,4.54,0.0042,0.0055,0.00485,6,spring
+03-Oct-24,GRACE_LAKE,Grace,GRAC-WQ-01,45.074738,-78.234212,39.4,15.3,dry,clear,rain,calm,64,0,7.53,0,40,5,yellow/brown,0.347,0.0105,0.02,3.78,0.005,0.005,0.005,10,fall
+14-Jun-25,GRACE_LAKE,Grace,GRAC-WQ-01,45.074738,-78.234212,39.9,18,dry,clear,overcast,rippled,175.8,0,8.21,0,60,4.3,yellow/brown,0.389,0.0082,0.036,3.65,0.004,0.0041,0.00405,6,spring
+04-Jul-24,KASHAGAWIGAMOG_LAKE,Grass,GRAS-WQ-01,45.041519,-78.540541,7.5,27.4,dry,clear,rain,rippled,96,0,8.05,0,80,3.35,yellow/brown,0.311,0.0065,0.02,3.22,0.0066,0.0083,0.00745,7,spring
+10-Oct-24,KASHAGAWIGAMOG_LAKE,Grass,GRAS-WQ-01,45.041519,-78.540541,6.1,13.4,dry,partial,drizzle,rippled,88.5,0,7.73,0,40,3.3,yellow/brown,0.388,0.0263,0.023,3.46,0.0067,0.0068,0.00675,10,fall
+20-Jun-25,KASHAGAWIGAMOG_LAKE,Grass,GRAS-WQ-01,45.041519,-78.540541,9.2,17,dry,partial,rain,calm,115.9,0,8.05,0,60,4.6,yellow/brown,0.298,0.0189,0.02,3.46,0.0073,0.0075,0.0074,6,spring
+20-Jun-24,GROWLER_LAKE,Growler,GROW-WQ-01,45.147705,-78.63441,18.2,26.7,damp,partial,rain,rippled,16.6,0,6.92,0,40,2.8,yellow/brown,0.422,0.005,0.02,1.66,0.0062,0.0079,0.00705,6,spring
+17-Oct-24,GROWLER_LAKE,Growler,GROW-WQ-01,45.147603,-78.634506,18.6,5.7,dry,clear,clear,rippled,117.5,0,7.11,0,40,2.9,yellow/brown,0.297,0.012,0.02,1.86,0.0071,0.0073,0.0072,10,fall
+06-Feb-25,GROWLER_LAKE,Growler,GROW-WQ-01,45.147603,-78.634506,19.3,-14,dry,overcast,snow,rippled,23.1,0,9.46,0,20,4.7324532,yellow/brown,0.497,0.032,0.067,2.18,0.0098,0.009,0.0094,2,winter
+11-Jun-25,GROWLER_LAKE,Growler,GROW-WQ-01,45.147603,-78.634506,19.2,17.4,dry,partial,overcast,rippled,24.2,0,6.82,0,30,3.175,yellow/brown,0.372,0.005,0.02,2.16,0.0066,0.0065,0.00655,6,spring
+23-May-24,GULL_LAKE,Gull,GULL-WQ-03,44.824023,-78.77737,24.5,23,dry,partial,thunderstorm,wavy,75.9,0.131336322,8.09,0,80,3.1,yellow/brown,0.286,0.0184,0.277,3.56,0.0047,0.0047,0.0047,5,spring
+23-May-24,GULL_LAKE,Gull,GULL-WQ-02,44.84098,-78.79005,41.7,22.3,dry,partial,thunderstorm,wavy,72.6,0.131336322,8.03,0,60,3.25,yellow/brown,0.324,0.0263,0.025,3.55,0.0055,0.0049,0.0052,5,spring
+23-May-24,GULL_LAKE,Gull,GULL-WQ-01,44.87824,-78.76045,49.1,21.6,dry,partial,thunderstorm,wavy,74.1,0.131336322,7.92,0,60,3.5,yellow/brown,0.284,0.0325,0.594,3.62,0.0058,0.004,0.0049,5,spring
+09-Dec-24,GULL_LAKE,Gull,GULL-WQ-03,44.82405,-78.77773,24.1,19.6,dry,clear,sunny,calm,70,0.131336322,8.41,0,40,6.23,yellow/brown,0.218,0.007,0.02,3.63,0.0046,0.0049,0.00475,12,winter
+09-Dec-24,GULL_LAKE,Gull,GULL-WQ-02,44.84098,-78.79005,56.2,24.7,dry,clear,sunny,calm,69.2,0.131336322,7.99,0,20,6.4,yellow/brown,0.208,0.0069,0.02,3.55,0.0042,0.0044,0.0043,12,winter
+09-Dec-24,GULL_LAKE,Gull,GULL-WQ-01,44.87926,-78.76026,47.8,30.1,dry,clear,sunny,calm,63.6,0.131336322,8.03,0,50,6.71,yellow/brown,0.232,0.0156,0.02,3.54,0.0055,0.0057,0.0056,12,winter
+23-Jan-25,GULL_LAKE,Gull,GULL_WQ_03,44.823996,-78.777372,24.6,-9,dry,overcast,snow,wavy,97.6,0.131336322,8.24,0,60,4.807166967,yellow/brown,0.318,0.0301,0.083,4.11,0.0067,0.0068,0.00675,1,winter
+05-May-25,GULL_LAKE,Gull,GULL-WQ-01,44.87926,-78.76026,48.9,16.4,dry,partial,clear,wavy,63.4,0.131336322,7.79,0,40,3.35,yellow/brown,0.202,0.0084,0.104,3.62,0.0058,0.013,0.0094,5,spring
+05-May-25,GULL_LAKE,Gull,GULL-WQ-02,44.84098,-78.79005,50.1,15.9,dry,partial,clear,wavy,64,0.131336322,7.86,0,40,3.3,yellow/brown,0.208,0.0069,0.1,3.68,0.0062,0.0046,0.0054,5,spring
+05-May-25,GULL_LAKE,Gull,GULL-WQ-03,44.823996,-78.777372,25.4,14.2,dry,clear,clear,wavy,73.5,0.131336322,7.63,0,40,4,yellow/brown,0.233,0.0051,0.097,4,0.008,0.0081,0.00805,5,spring
+26-Jul-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22176,-78.41139,40.1,30,dry,partial,rain,rippled,47.3,0.75,8.45,0,50,4.85,yellow/brown,0.173,0.005,0.02,2.96,0.0051,0.0051,0.0051,7,spring
+26-Jul-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18242,-78.3908,36,26,dry,partial,rain,rippled,47.7,0.75,8.52,0,20,4.85,yellow/brown,0.165,0.005,0.02,2.87,0.0033,0.0033,0.0033,7,spring
+26-Jul-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.18226,-78.39081,11.9,28,dry,partial,rain,rippled,90.1,0.75,8.25,0,40,4.15,yellow/brown,0.257,0.0119,0.02,2.64,0.0035,0.0035,0.0035,7,spring
+28-Sep-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22132,78.41251,36.4,11.5,damp,overcast,rain,rippled,34.7,0.5,7.84,0,40,4.9,yellow/brown,0.151,0.005,0.02,2.95,0.0042,0.0042,0.0042,9,fall
+28-Sep-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18433,-78.3901,27.8,12.1,damp,overcast,rain,rippled,35.1,0.5,7.81,0,40,5,yellow/brown,0.155,0.005,0.02,2.97,0.0041,0.0041,0.0041,9,fall
+28-Sep-22,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.1574,-78.39926,15.8,11.2,damp,overcast,rain,rippled,68.7,0.5,7.91,0,40,3.05,yellow/brown,0.242,0.005,0.02,2.74,0.0058,0.0058,0.0058,9,fall
+23-May-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18425,-78.39033,30.8,21.6,dry,clear,sunny,wavy,29.3,0.75,7.98,0,35,5.1,yellow/brown,0.202,0.0062,0.082,4.2,0.0078,0.0078,0.0078,5,spring
+23-May-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22174,-78.41153,36.1,18.6,dry,clear,sunny,wavy,26.2,0.5,7.92,0,35,4.35,yellow/brown,0.237,0.0104,0.084,3.8,0.0086,0.0086,0.0086,5,spring
+23-May-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.16039,-78.39861,18.3,20.1,dry,partial,sunny,rippled,42.5,0.1,7.93,50,60,2.25,yellow/brown,0.301,0.0104,0.02,3.34,0.0108,0.0108,0.0108,5,spring
+10-Jun-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.16065,-78.39838,8.9,18.45,dry,partial,rain,rippled,90.3,0.25,7.91,0,50,4.65,yellow/brown,0.498,0.0052,0.02,2.75,0.0028,0.0028,0.0028,6,spring
+10-Jun-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18242,-78.39081,26.5,16.7,dry,partial,rain,wavy,56.5,0,8,150,40,6.6,blue/green,1.31,0.0083,0.02,3.2,0.002,0.002,0.002,6,spring
+10-Jun-23,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22176,-78.41139,36.7,20.2,dry,partial,rain,wavy,51.2,0,8,0,60,5.45,blue/green,0.624,0.0064,0.02,2.74,0.002,0.002,0.002,6,spring
+18-Jun-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22176,-78.41139,36.6,34.4,damp,partial,rain,rippled,38.1,0,7.82,0,30,4,yellow/brown,0.22,0.005,0.02,2.64,0.0042,0.0042,0.0042,6,spring
+18-Jun-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18242,-78.39086,25.8,28.8,damp,clear,rain,wavy,38.5,0,7.95,0,30,4.15,yellow/brown,0.252,0.0077,0.02,2.75,0.004,0.0038,0.0039,6,spring
+18-Jun-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.18226,-78.09081,13.3,35.9,damp,clear,rain,calm,61.6,0,7.8,0,50,2,yellow/brown,0.33,0.005,0.02,2.18,0.0071,0.0083,0.0077,6,spring
+10-Oct-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-01,45.22176,-78.41139,34.2,8.9,damp,overcast,rain,wavy,42.4,0,8.33,0,60,3.46,yellow/brown,0.287,0.0082,0.02,2.69,0.0047,0.0039,0.0043,10,fall
+10-Oct-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-02,45.18242,-78.39086,33.9,10.2,damp,overcast,rain,rough,42,0,7.34,0,40,3.375,yellow/brown,0.304,0.0086,0.02,2.78,0.0044,0.0047,0.00455,10,fall
+10-Oct-24,HALIBURTON_LAKE,Haliburton,HALB-WQ-03,45.18226,-78.09081,13.6,14.1,damp,partial,rain,rippled,77.6,0,7.37,0,60,1.57,yellow/brown,0.464,0.0107,0.02,2.26,0.0075,0.0078,0.00765,10,fall
+28-Feb-25,HALIBURTON_LAKE,Haliburton,HALI-WQ-01,45.18242,-78.39081,35.8,-5,dry,overcast,overcast,calm,32.5,0,7.78,0,40,4.965052663,yellow/brown,0.0189,0.0189,0.118,2.75,0.0072,0.0058,0.0065,2,winter
+16-Jun-25,HALIBURTON_LAKE,Haliburton,HALI-WQ-01,45.22086,-78.413715,39,18,dry,clear,calm,calm,238,0,7.75,0,30,6.8,yellow/brown,0.255,0.0228,0.075,2.78,0.0044,0.0039,0.00415,6,spring
+16-Jun-25,HALIBURTON_LAKE,Haliburton,HALI-WQ-02,45.18433,-78.3901,30,23,dry,clear,calm,rippled,218,0,8.04,0,60,4.45,yellow/brown,0.221,0.0126,0.068,2.64,0.0036,0.0044,0.004,6,spring
+16-Jun-25,HALIBURTON_LAKE,Haliburton,HALI-WQ-03,45.150002,-78.397862,14.5,23,dry,partial,calm,rippled,267,0,8.11,0,60,3.38,yellow/brown,0.307,0.0093,0.02,2.27,0.0077,0.0062,0.00695,6,spring
+22-Jul-22,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.10494,-78.73642,71,17.53333333,dry,partial,rain,rippled,20.5,0,7.6,0,0,4.65,yellow/brown,0.188,0.0136,0.02,2.97,0.0029,0.0029,0.0029,7,spring
+09-Jun-22,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.10485,-78.73687,60,23,dry,clear,cold,rippled,26.1,0,7.7,0,0,4.5,yellow/brown,5,0.0052,0.02,2.79,0.0034,0.0034,0.0034,6,spring
+07-Jul-23,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.10494,-78.73642,52.6,24.8,dry,partial,thunderstorm,wavy,19.6,0.5,8.08,0,20,4.8,blue/green,0.223,0.0095,0.032,2.57,0.0038,0.0038,0.0038,7,spring
+17-Oct-23,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.10494,-78.73642,69.8,12,dry,clear,clear,calm,20.9,0.25,7.69,150,40,6.4,blue/green,0.292,0.0312,0.02,2.56,0.0036,0.0036,0.0036,10,fall
+06-Dec-24,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.10532,-78.73632,72,18.3,dry,partial,overcast,calm,24.7,0,7.43,0,20,5.9,blue/green,0.187,0.005,0.034,3,0.0041,0.0032,0.00365,12,winter
+08-Oct-24,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.70494,-78.73642,72.1,8.1,dry,overcast,clear,wavy,24.8,0,7.13,0,20,6.7,blue/green,0.284,0.02,0.02,2.43,0.0035,0.0036,0.00355,10,fall
+02-Jun-25,HAWKHALLS_LAKE,Halls,HALL-WQ-01,45.70494,-78.73642,75,19,dry,clear,clear,wavy,21.2,0,7.53,0,70,6.55,blue/green,0.199,0.0096,0.06,2.66,0.0032,0.0044,0.0038,6,spring
+04-Jul-24,KASHAGAWIGAMOG_LAKE,Head,HEAD-WQ-01,45.053619,-78.518076,5.4,26.3,dry,clear,rain,rippled,85.5,0,8.1,0,80,2.35,yellow/brown,0.365,0.0076,0.02,2.86,0.0115,0.013,0.01225,7,spring
+25-Oct-24,KASHAGAWIGAMOG_LAKE,Head,HEAD-WQ-01,45.053619,-78.518076,4.5,22.15,dry,overcast,sunny,calm,94.5,0,8.43,0,60,2.25,yellow/brown,0.412,0.0084,0.02,3.92,0.0114,0.0105,0.01095,10,fall
+20-Jun-25,KASHAGAWIGAMOG_LAKE,Head,HEAD-WQ-01,45.053619,-78.518076,5.6,18,dry,partial,rain,rippled,97.8,0,8.02,0,80,2.85,yellow/brown,0.274,0.115,0.02,3,0.0078,0.0073,0.00755,6,spring
+09-Jul-24,MOUNTAIN_HORSESHOE,Horseshoe,HORS-WQ-01,44.99394,-78.686847,21.7,26.1,damp,overcast,rain,rippled,70.7,0,8.07,0,80,5.7,blue/green,0.262,0.005,0.02,3.57,0.0042,0.0034,0.0038,7,spring
+19-Sep-24,MOUNTAIN_HORSESHOE,Horseshoe,HORS-WQ-01,44.99394,-78.702393,21.4,17.5,dry,clear,clear,calm,54.8,0,7.99,0,30,6.9,blue/green,0.325,0.0171,0.02,3.3,0.0044,0.0044,0.0044,9,fall
+06-Jun-25,MOUNTAIN_HORSESHOE,Horseshoe,HORS-WQ-01,44.99394,-78.702393,24.7,23,dry,partial,clear,calm,74.7,0,7.7,0,80,4.4,yellow/brown,0.226,0.0066,0.046,3.39,0.0038,0.004,0.0039,6,spring
+08-Feb-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,45.07221,-78.55888,28.5,25.1,dry,partial,rain,rippled,131.5,2,7.21,0,40,5,yellow/brown,0.277,0.005,0.02,3.91,0.0036,0.0036,0.0036,2,winter
+08-Feb-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99291,-78.59818,22.5,22,damp,overcast,rain,rippled,122,1,7.53,0,40,4.2,yellow/brown,0.277,0.005,0.02,4.04,0.0031,0.0031,0.0031,2,winter
+08-Feb-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.98475,-78.60368,39,21.7,dry,partial,rain,rippled,122.2,3,7.56,0,40,4.8,yellow/brown,0.243,0.0091,0.02,3.94,0.0038,0.0038,0.0038,2,winter
+21-Oct-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,44.52648515,-78.56285423,18.3,11.75,dry,partial,rain,wavy,90.5,0,7,0,50,4.8,yellow/brown,0.246,0.005,0.02,4.14,0.0056,0.0056,0.0056,10,fall
+21-Oct-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99399152,-78.59186006,25.9,12.5,damp,overcast,rain,rough,86.5,1,6.9,0,55,4.7,yellow/brown,0.248,0.0086,0.02,5.2,0.0053,0.0053,0.0053,10,fall
+21-Oct-22,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.98398593,-78.60541893,29.1,11,dry,partial,rain,rough,88.6,0,6.86,0,48.57142857,4.6,yellow/brown,0.21,0.0067,0.037,4.24,0.0068,0.0068,0.0068,10,fall
+19-May-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.9842,-78.60236,36.2,18.6,dry,overcast,overcast,wavy,74.2,0,8.8,0,40,3.95,yellow/green,0.248,0.0175,0.037,4.01,0.0071,0.0071,0.0071,5,spring
+19-May-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99343,-78.5976,32.1,18.5,dry,overcast,overcast,wavy,74.1,0,8.18,0,40,3.9,yellow/green,0.267,0.0068,0.035,3.99,0.0061,0.0061,0.0061,5,spring
+19-May-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,44.52648515,-78.56285423,24.8,16.4,dry,overcast,overcast,wavy,72.4,0.25,8.33,0,40,3.95,yellow/green,0.279,0.0064,0.032,3.9,0.0052,0.0052,0.0052,5,spring
+16-Oct-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,45.0093106,-78.5747769,24.2,11.2,dry,overcast,rain,wavy,81.1,0.25,7.65,0,50,4,yellow/brown,0.751,0.0404,0.02,4.06,0.005,0.005,0.005,10,fall
+16-Oct-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.9837414,-78.6066184,33.9,11.2,dry,overcast,rain,wavy,76.4,0.125,8.02,0,60,5.2,yellow/brown,0.325,0.0108,0.02,4.04,0.0049,0.0049,0.0049,10,fall
+16-Oct-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.9977976,-78.5671603,34.9,11.2,dry,overcast,rain,wavy,80,0,7.99,0,40,4.275,yellow/brown,0.295,0.005,0.0196,4.48,0.0046,0.0046,0.0046,10,fall
+16-Oct-23,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-04,45.040659,-78.5392555,7.6,11.2,dry,overcast,rain,wavy,92.4,0,7.67,0,50,2.7,yellow/brown,0.374,0.0085,0.028,4.06,0.0076,0.0076,0.0076,10,fall
+04-Jul-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,44.01221,-78.55888,24.5,26.5,dry,clear,rain,wavy,112,0,8,0,80,3.55,blue/green,0.319,0.005,0.02,3.92,0.0062,0.007,0.0066,7,spring
+04-Jul-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99291,-78.59818,32.8,26.6,damp,clear,rain,wavy,108.7,0,8.2,0,80,4.35,blue/green,0.29,0.005,0.02,3.95,0.005,0.007,0.006,7,spring
+04-Jul-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.9837414,-78.6066184,38.3,19.4,damp,clear,rain,wavy,109.9,0,8.24,0,40,4.65,blue/green,0.29,0.005,0.031,3.78,0.0062,0.0061,0.00615,7,spring
+10-Oct-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,44.52648515,-78.56285423,23.9,8.4,dry,overcast,drizzle,wavy,102.7,0,7.58,0,40,3.55,yellow/brown,0.339,0.005,0.02,3.62,0.0066,0.0069,0.00675,10,fall
+10-Oct-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99399152,-78.59186006,35.6,6.3,dry,overcast,drizzle,wavy,103.6,0,8.03,0,50,4.25,yellow/brown,0.367,0.0232,0.02,3.79,0.0059,0.0058,0.00585,10,fall
+10-Oct-24,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.98398593,-78.60541893,36.6,6.1,dry,overcast,drizzle,wavy,107.1,0,8.03,0,40,4,yellow/brown,0.342,0.022,0.02,3.81,0.0057,0.0058,0.00575,10,fall
+29-Jan-25,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.9837414,-78.6066184,35.3,-9,dry,partial,snow,frozen,116.7,0,8.55,0,40,4.958004194,yellow/brown,0.343,0.0192,0.098,4.06,0.0098,0.0086,0.0092,1,winter
+20-Jun-25,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-01,44.01221,-78.55888,24.7,17,dry,partial,rain,rippled,124.5,0,8.15,0,50,4.75,yellow/brown,0.332,0.0059,0.02,3.77,0.0077,0.0065,0.0071,6,spring
+20-Jun-25,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-02,44.99291,-78.59818,28.9,16,dry,overcast,rain,wavy,118.1,0,8.29,0,80,3.8,yellow/brown,0.246,0.0086,0.02,3.84,0.0059,0.0057,0.0058,6,spring
+20-Jun-25,KASHAGAWIGAMOG_LAKE,Kashagawigamog,KASH-WQ-03,44.9837414,-78.6066184,39.4,15,dry,overcast,rain,wavy,125.4,0,8.31,0,80,3.7,yellow/brown,0.24,0.0052,0.02,3.81,0.007,0.0069,0.00695,6,spring
+09-Sep-22,KENNISIS_LAKE,Kennisis,BIG K-2,45.204381,-78.664856,66.9,18.8,dry,clear,sunny,calm,18.9,0,7.6,0,30,5.7,yellow/brown,0.2,0.0077,0.02,2.67,0.0031,0.0031,0.0031,9,fall
+22-Jul-22,KENNISIS_LAKE,Kennisis,BIG K-2,45.2864798,-78.611496,69.2,20.5,dry,clear,rain,rippled,24.5,0,8.2,0,10,4.8,yellow/brown,0.202,0.0128,0.02,3.01,0.0021,0.0021,0.0021,7,spring
+06-Apr-23,KENNISIS_LAKE,Kennisis,BIG K-2,45.120577,-78.395348,68.3,16.8,dry,clear,windy,rippled,16.7,0.5,7.92,0,40,6.75,blue/green,0.174,0.0077,0.068,2.73,0.0032,0.0032,0.0032,4,winter
+13-Sep-23,KENNISIS_LAKE,Kennisis,BIG K-2,45.204381,-78.664856,54.5,13.4,drizzle,overcast,rain,rippled,15.8,0,6.65,0,40,5.5,blue/green,0.2,0.005,0.171,2.51,0.0107,0.0107,0.0107,9,fall
+21-May-24,KENNISIS_LAKE,Kennisis,BIG K-2,45.20153,-78.66621,66.3,21.3,drizzle,overcast,sunny,calm,22.7,0,5.83,0,35,6,colorless,0.207,0.0076,0.063,2.2,0.0033,0.0027,0.003,5,spring
+17-Sep-24,KENNISIS_LAKE,Kennisis,BIG K-2,45.70153,-78.66621,66.6,19.3,dry,clear,clear,rippled,19.8,0,8.97,0,20,6.9,yellow/brown,0.205,0.0265,0.02,2.5,0.0034,0.0033,0.00335,9,fall
+09-Sep-22,KENNISIS_LAKE,Kennisis,BIG K-4,45.224608,-78.612922,52.3,21.9,dry,clear,clear,calm,20.3,0,7.36,0,15,6,yellow/brown,0.176,0.005,0.02,2.64,0.0028,0.0028,0.0028,9,fall
+21-Jul-22,KENNISIS_LAKE,Kennisis,BIG K-4,45.21178543,-78.576256,51.4,22.7,dry,clear,rain,rippled,25.1,0,8.05,0,30,4.25,yellow/brown,0.213,0.0156,0.02,3.02,0.0022,0.0022,0.0022,7,spring
+03-Nov-23,KENNISIS_LAKE,Kennisis,BIG K-4,45.22513,-78.61004,39.4,-4,dry,partial,overcast,calm,19.2,0.125,8.35,0,20,5.015801636,yellow/brown,0.213,0.0145,0.112,2.88,0.0034,0.0034,0.0034,11,fall
+06-Apr-23,KENNISIS_LAKE,Kennisis,BIG K-4,45.1334,-78.3632,39.5,16.2,dry,clear,windy,rippled,16.2,0.75,7.98,0,0,6.9,blue/green,0.15,0.005,0.075,2.88,0.0034,0.0034,0.0034,4,winter
+13-Sep-23,KENNISIS_LAKE,Kennisis,BIG K-4,45.22513,-78.61004,38,14.8,damp,partial,rain,wavy,15.1,0,7.06,0,40,5.4,yellow/brown,0.23,0.0282,0.02,2.99,0.0441,0.0441,0.0441,9,fall
+03-Mar-24,KENNISIS_LAKE,Kennisis,BIG K-4,45.22407,-78.61151,35.5,3.7,dry,overcast,drizzle,calm,30.3,0.125,8.63,0,20,4.960823582,yellow/brown,0.211,0.0198,0.094,2.77,0.003,0.0043,0.00365,3,winter
+21-May-24,KENNISIS_LAKE,Kennisis,BIG K-4,45.22508,-78.61304,53.8,21.3,drizzle,overcast,rain,calm,23.2,0,6.06,0,40,6.85,yellow/brown,0.232,0.0091,0.062,2.38,0.0028,0.0032,0.003,5,spring
+17-Sep-24,KENNISIS_LAKE,Kennisis,BIG K-4,45.22508,-78.61304,49.8,18,dry,clear,clear,calm,19,0,8.44,0,40,6.3,yellow/brown,0.201,0.005,0.02,2.51,0.0023,0.0029,0.0026,9,fall
+13-Sep-23,KENNISIS_LAKE,Kennisis,LITLLE K-1,45.249933,-78.597144,42,15.6,damp,overcast,rain,rippled,13.1,0,7.05,0,40,2.9,yellow/brown,0.261,0.054,0.02,1.95,0.017,0.017,0.017,9,fall
+09-Sep-22,KENNISIS_LAKE,Kennisis,LITTLE K-1,45.249933,-78.597144,34.1,22.9,dry,clear,clear,rippled,18.5,0,7.27,0,20,3.7,yellow/brown,0.259,0.005,0.02,2.41,0.0034,0.0034,0.0034,9,fall
+22-Jul-22,KENNISIS_LAKE,Kennisis,LITTLE K-1,45.249933,-78.597144,40,23.1,damp,partial,rain,calm,24.31,0,7.94,0,20,2.25,yellow/brown,0.288,0.0146,0.02,2.26,0.0032,0.0032,0.0032,7,spring
+06-Apr-23,KENNISIS_LAKE,Kennisis,LITTLE K-1,45.249933,-78.597144,35.3,19.6,dry,clear,windy,rippled,13.2,0.2,7.7,0,30,4.4,yellow/brown,0.208,0.0068,0.108,2.28,0.0042,0.0042,0.0042,4,winter
+21-May-24,KENNISIS_LAKE,Kennisis,LITTLE K-1,45.25018,-78.59735,44.8,21.3,drizzle,overcast,rain,calm,18.8,0,5.93,0,40,3.23,yellow/brown,0.26,0.0083,0.065,1.7,0.0039,0.0044,0.00415,5,spring
+17-Sep-24,KENNISIS_LAKE,Kennisis,LITTLE K-1,45.249933,-78.597144,38.6,23.2,dry,clear,clear,calm,17,0,8.32,0,40,4,yellow/brown,0.256,0.0054,0.02,1.85,0.0051,0.0039,0.0045,9,fall
+09-Sep-22,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.254825,-78.576811,23.6,26.4,dry,clear,calm,rippled,16.8,0.5,7.14,0,20,3.6,yellow/brown,0.258,0.005,0.02,2.06,0.0092,0.0092,0.0092,9,fall
+21-Jul-22,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.25497786,-78.576811,30,23.8,drizzle,overcast,rain,rippled,31.9,0,8.6,0,20,2.5,yellow/brown,0.28,0.0121,0.02,2.25,0.0039,0.0039,0.0039,7,spring
+03-Nov-23,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.254825,-78.576811,26,-4,dry,overcast,overcast,rippled,17.8,0.164285714,7.93,0,40,4.826902679,yellow/brown,0.265,0.0483,0.102,2.28,0.0046,0.0046,0.0046,11,fall
+06-Apr-23,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.254825,-78.576811,24.8,21.9,dry,clear,windy,rippled,12.6,0.4,7.6,0,30,4.3,yellow/brown,0.248,0.005,0.068,2.19,0.005,0.005,0.005,4,winter
+13-Sep-23,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.254825,-78.576811,26.2,15.3,damp,overcast,rain,rippled,13.1,0,7.03,0,40,2.85,yellow/brown,0.334,0.0154,0.02,1.84,0.0045,0.0045,0.0045,9,fall
+03-Mar-24,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.254825,-78.576811,26.5,1,dry,overcast,drizzle,rippled,22.5,0.25,7.94,0,60,4.833951147,yellow/brown,0.278,0.0315,0.089,2.03,0.0055,0.0061,0.0058,3,winter
+21-May-24,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.25536,-78.57631,24.9,21.3,drizzle,overcast,rain,calm,19,0,6,0,40,3.15,yellow/brown,0.27,0.0143,0.054,1.62,0.0039,0.0044,0.00415,5,spring
+17-Sep-24,KENNISIS_LAKE,Kennisis,LITTLE K-2,45.25536,-78.57631,25.4,24,dry,clear,clear,calm,16.2,0,7.79,0,40,4.4,yellow/brown,0.268,0.0207,0.02,1.78,0.0049,0.0043,0.0046,9,fall
+09-Sep-22,KENNISIS_LAKE,Kennisis,Paddy Bay,45.226625,-78.648431,11.3,21.3,dry,clear,clear,rippled,17.7,0.3,7.6,0,40,5.25,yellow/brown,0.263,0.005,0.02,2.27,0.0041,0.0041,0.0041,9,fall
+21-Jul-22,KENNISIS_LAKE,Kennisis,Paddy Bay,45.226625,-78.648431,14.3,24.1,dry,partial,rain,rippled,22.7,0,8.34,0,30,2.9,yellow/brown,0.302,0.0136,0.02,2.3,0.0036,0.0036,0.0036,7,spring
+06-Apr-23,KENNISIS_LAKE,Kennisis,Paddy Bay,45.1335,-78.386,11.2,24.3,dry,clear,windy,rippled,13.5,0.4,7.39,0,30,5.8,yellow/brown,0.311,0.0051,0.028,2.52,0.0047,0.0047,0.0047,4,winter
+13-Sep-23,KENNISIS_LAKE,Kennisis,Paddy Bay,45.22625,-78.648341,9.7,15.8,damp,overcast,rain,rippled,13,0,6.78,0,40,2.75,yellow/brown,0.375,0.0213,0.02,2.04,0.0025,0.0025,0.0025,9,fall
+21-May-24,KENNISIS_LAKE,Kennisis,Paddy Bay,45.21783,-78.64758,12.9,21.3,drizzle,overcast,rain,rippled,19,0,6.04,0,40,3.5,yellow/brown,0.275,0.0077,0.02,1.73,0.0057,0.0046,0.00515,5,spring
+16-Sep-24,KENNISIS_LAKE,Kennisis,Paddy Bay,45.22651,-78.64866,11.5,27.2,dry,clear,sunny,calm,33.3,0,8.67,0,0,3.85,yellow/brown,0.249,0.0267,0.02,1.99,0.0031,0.0044,0.00375,9,fall
+27-Feb-25,KENNISIS_LAKE,Kennisis,LITTLE-K2,45.254825,-78.576811,25.4,-2,dry,partial,clear,rippled,21.3,0,7.6,0,40,4.818444517,yellow/brown,0.392,0.0403,0.116,1.98,0.009,0.007,0.008,2,winter
+27-Feb-25,KENNISIS_LAKE,Kennisis,BIG-K4,45.22508,-78.61304,52.7,2,dry,partial,sunny,rippled,25.9,0,7.73,0,40,5.2032909,yellow/brown,0.214,0.0124,0.083,2.62,0.0035,0.0031,0.0033,2,winter
+20-May-25,KENNISIS_LAKE,Kennisis,Little K-1,45.249933,-78.597144,40.6,8.766666667,dry,clear,cold,rippled,17.7,0,7.53,20,0,3.95,yellow/brown,0.264,0.0051,0.141,1.91,0.0091,0.0059,0.0075,5,spring
+20-May-25,KENNISIS_LAKE,Kennisis,Big K-4,45.22508,-78.61304,49.4,8.1,dry,clear,cold,calm,20.7,0,7.85,20,0,5.2,yellow/brown,0.18,0.005,0.1,2.4,0.0025,0.002,0.00225,5,spring
+20-May-25,KENNISIS_LAKE,Kennisis,Big K-2,45.70153,-78.66621,68.1,6.8,dry,clear,sunny,wavy,20.6,0,8.58,0,0,4.85,yellow/brown,0.2,0.005,0.096,2.41,0.0024,0.0022,0.0023,5,spring
+20-May-25,KENNISIS_LAKE,Kennisis,Little K-2,45.254825,-78.576811,27.9,11.4,dry,clear,cold,rippled,16.9,0,7.31,0,0,4,yellow/brown,0.31,0.0059,0.119,1.86,0.0028,0.0028,0.0028,5,spring
+03-Dec-25,KOSHLONG_LAKE,Koshlong,KOSH-WQ-01,44.968936,-78.489889,42.2,-5,dry,overcast,overcast,frozen,63.5,0,7.83,0,3,5.05527306,yellow/brown,0.369,0.0186,0.0865,2.09,0.00619,0.006,0.006095,12,winter
+26-Jun-25,KOSHLONG_LAKE,Koshlong,KOSH-WQ-01,44.968936,-78.489889,42.5,19.2,drizzle,overcast,clear,wavy,66.5,0,8.4,0,20,3.1,yellow/brown,0.265,0.005,0.02,1.88,0.0046,0.0046,0.0046,6,spring
+18-Jul-24,LIPSY_LAKE,Lipsy,LIPS-WQ-01,45.174896,-78.635529,53.2,20.1,damp,overcast,mixed,wavy,19.7,0,7.87,0,90,2.8,yellow/brown,0.32,0.005,0.02,2.31,0.0054,0.0042,0.0048,7,spring
+18-Jul-24,LIPSY_LAKE,Lipsy,LIPS-WQ-02,45.175551,-78.640925,40.9,17.8,damp,partial,mixed,rippled,18.8,0,7.09,0,40,2.8,yellow/brown,0.428,0.0082,0.02,2.77,0.0092,0.0065,0.00785,7,spring
+05-Oct-24,LIPSY_LAKE,Lipsy,LIPS-WQ-01,45.174896,-78.635529,53.45,9.3,damp,clear,dry,calm,31.9,0,7.5,0,20,4.5,yellow/brown,0.288,0.005,0.02,2.29,0.004,0.0046,0.0043,10,fall
+05-Oct-24,LIPSY_LAKE,Lipsy,LIPS-WQ-02,45.176206,-78.630925,42.9,10.4,dry,clear,dry,calm,17.9,0,7.19,0,40,4.9,yellow/brown,0.31,0.0361,0.02,2.5,0.0034,0.0039,0.00365,10,fall
+03-Nov-25,LIPSY_LAKE,Lipsy,LIPS-WQ-01,45.174896,-78.635529,53.7,7,dry,partial,clear,frozen,21.2,0,7.1,0,80,5.217387837,yellow/brown,0.273,0.039,0.137,3.02,0.00439,0.0086,0.006495,11,fall
+31-May-25,LIPSY_LAKE,Lipsy,LIPS-WQ-02,45.174896,-78.635529,53.3,10,dry,overcast,rain,calm,16.4,0,7.83,0,20,4.3,yellow/brown,0.186,0.005,0.047,2.46,0.0039,0.0039,0.0039,5,spring
+22-Jul-22,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_01,45.1633,-78.7357,45,29,dry,partial,rain,rippled,15.2,0,7.5,0,20,4.55,yellow/brown,0.186,0.0138,0.02,3.16,0.0041,0.0041,0.0041,7,spring
+22-Jul-22,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-02,45.1633,-78.7357,88,30,dry,partial,rain,wavy,14.9,0,7.6,0,20,4.55,yellow/brown,0.183,0.0129,0.02,3.14,0.0034,0.0034,0.0034,7,spring
+09-Jun-22,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_01,45.1633,-78.7357,61.2,26,dry,clear,sunny,rippled,16.6,0,7.35,0,0,4.9,blue/green,0.142,0.005,0.02,2.94,0.0032,0.0032,0.0032,6,spring
+09-Jun-22,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-02,45.1633,-78.7357,50,26,dry,clear,sunny,rippled,16.3,0,7.38,0,0,4.9,blue/green,0.146,0.005,0.02,2.88,0.0041,0.0041,0.0041,6,spring
+29-Jun-23,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_01,45.1595,-78.7027,88.7,23.9,dry,clear,partial,rippled,13.6,0.5,6.97,0,20,3.95,yellow/brown,0.167,0.005,0.02,2.83,0.0044,0.0044,0.0044,6,spring
+29-Jun-23,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_02,45.15152,-78.70792,34.9,23.7,dry,clear,calm,rippled,13.9,0.5,7,0,20,4.55,blue/green,0.5,0.005,0.02,2.71,0.0046,0.0046,0.0046,6,spring
+10-Mar-23,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-01,45.1595,-78.7027,86.4,23.9,dry,clear,clear,calm,23.7,0,8.31,0,20,8.9,blue/green,0.213,0.0059,0.02,3.27,0.002,0.002,0.002,3,winter
+10-Mar-23,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-02,45.15152,-78.70792,17.2,25.6,dry,clear,clear,rippled,23.5,0,8.02,0,20,8.25,blue/green,0.225,0.0212,0.02,3.09,0.002,0.002,0.002,3,winter
+29-May-24,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_01,45.15987,-78.71275,53.5,16.1,dry,clear,rain,rippled,17.2,0,7.09,0,60,7.4,yellow/brown,0.176,0.0055,0.067,2.43,0.003,0.0027,0.00285,5,spring
+29-May-24,HAWKHALLS_LAKE,Little Hawk,LHAW_WQ_02,45.14437,-78.7202,37.5,17,dry,partial,rain,rippled,18.8,0,7.38,0,40,6,yellow/brown,0.163,0.0072,0.051,2.45,0.0029,0.0029,0.0029,5,spring
+24-Sep-24,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-01,45.1633,-78.7357,86.4,15.5,drizzle,overcast,rain,wavy,19.6,0,7.7,0,40,4.2,blue/green,0.204,0.009,0.02,3.45,0.0036,0.0039,0.00375,9,fall
+24-Sep-24,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-02,45.14437,-78.7202,33.4,15.1,drizzle,overcast,rain,rough,19.6,0,7.47,0,50,4.6,blue/green,0.19,0.0236,0.02,2.81,0.003,0.0046,0.0038,9,fall
+02-Jun-25,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-02,45.14437,-78.7202,24,20,dry,clear,clear,rippled,14,0,7.44,0,40,7.35,blue/green,0.179,0.0069,0.078,2.77,0.0031,0.003,0.00305,6,spring
+02-Jun-25,HAWKHALLS_LAKE,Little Hawk,LHAW-WQ-01,45.1633,-78.7357,86.4,19,dry,clear,clear,rippled,12.8,0,7.46,0,40,7.1,blue/green,0.178,0.005,0.076,2.86,0.0028,0.0032,0.003,6,spring
+15-Jul-24,HARCOURTPARK_LAKE,Little Straggle,LSTL_WQ_01,45.125833,-78.201111,15.5,25.8,dry,overcast,rain,rippled,87.9,0,8.04,0,90,4.9,yellow/brown,0.383,0.005,0.02,3.4,0.0072,0.0071,0.00715,7,spring
+01-Oct-24,HARCOURTPARK_LAKE,Little Straggle,LSTL_WQ_01,45.125833,-78.201111,11.1,22.6,dry,overcast,overcast,calm,80.9,0,8.04,0,60,6.2,blue/green,0.448,0.0065,0.02,3.29,0.0073,0.0098,0.00855,10,fall
+30-Jan-25,HARCOURTPARK_LAKE,Little Straggle,LSTL-WQ-01,45.125833,-78.201111,18.8,-8,dry,partial,overcast,frozen,103.9,0,8.39,0,40,4.725404732,yellow/brown,0.45,0.0885,0.036,3.6,0.011,0.0122,0.0116,1,winter
+03-Jul-25,HARCOURTPARK_LAKE,Little Straggle,LSTL-WQ-01,45.125833,-78.201111,17.6,19,dry,clear,clear,rippled,74.9,0,8.21,0,80,4.25,yellow/brown,0.506,0.005,0.02,3.14,0.0084,0.0079,0.00815,7,spring
+29-Jul-22,MISKWABI_LAKE,Long,LONG-WQ-01,45.04575,-78.35854,18.7,21.8,damp,partial,rain,rippled,110.2,2,7.31,0,40,4.25,blue/green,0.211,0.005,0.02,4.92,0.0044,0.0044,0.0044,7,spring
+20-Sep-22,MISKWABI_LAKE,Long,LONG-WQ-01,45.04575,-78.34691,17.6,18.6,damp,overcast,rain,rippled,67.3,0.5,8.26,0,30,5.25,blue/green,0.187,0.0073,0.02,5.1,0.0026,0.0026,0.0026,9,fall
+15-Jun-23,MISKWABI_LAKE,Long,LONG-WQ-01,45.0459,-78.35785,15.4,22.8,dry,overcast,rain,rippled,86.16666667,0,8.043333333,0,30,7.15,blue/green,0.203,0.0085,0.02,5.82,0.0027,0.0027,0.0027,6,spring
+25-Sep-23,MISKWABI_LAKE,Long,LONG-WQ-01,45.04575,-78.35854,17.2,17.8,dry,clear,clear,wavy,69.8,0,8.72,50,100,6.8,blue/green,0.265,0.0184,0.02,4.88,0.0048,0.0048,0.0048,9,fall
+06-Dec-24,MISKWABI_LAKE,Long,LONG-WQ-01,45.04572,-78.35782,20,21.8,dry,clear,sunny,rippled,92.6,0,8.03,0,90,5.6,blue/green,0.27,0.0057,0.02,4.71,0.0035,0.0038,0.00365,12,winter
+18-Sep-24,MISKWABI_LAKE,Long,LONG-WQ-01,45.004575,-78.35854,20.1,19.2,dry,clear,clear,calm,97.2,0,8.06,0,80,6.45,blue/green,0.226,0.005,0.02,5.28,0.0045,0.0058,0.00515,9,fall
+04-Jun-25,MISKWABI_LAKE,Long,LONG-WQ-01,45.04575,-78.34691,18,23,dry,partial,clear,rippled,79.9,0,7.88,0,80,7.35,blue/green,0.298,0.023,0.02,4.79,0.0052,0.0049,0.00505,6,spring
+08-May-22,PAUDASH_LAKE,Lower Paudash,PAUD-WQ-03,44.96819,-78.01601,19,21,dry,partial,rain,wavy,80.5,0.5,8.48,0,40,6.7,yellow/brown,0.274,0.0071,0.02,4.16,0.0037,0.0037,0.0037,5,spring
+17-Sep-22,PAUDASH_LAKE,Lower Paudash,PAUD-WQ-03,44.96204,-78.01704,22,16,damp,overcast,rain,calm,126.1,0.5,8.04,0,80,7.25,colorless,0.174,0.006,0.02,4.42,0.0033,0.0033,0.0033,9,fall
+29-Jul-22,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.05074,-78.32518,35,22.7,dry,partial,drizzle,rippled,110.1,0.5,7.33,0,40,4.25,blue/green,0.217,0.005,0.02,5.31,0.004,0.004,0.004,7,spring
+20-Sep-22,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.05074,-78.32518,32.6,18.3,damp,overcast,rain,rippled,67.7,1,8.24,0,20,6.3,blue/green,0.152,0.005,0.02,5.51,0.0024,0.0024,0.0024,9,fall
+15-Jun-23,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.05059,-78.32648,38,23.3,dry,partial,mixed,rippled,68.6,0,8.07,0,40,6.4,yellow/brown,0.247,0.0097,0.02,5.29,0.0021,0.0021,0.0021,6,spring
+25-Sep-23,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.0418013,-78.32518,43.2,16.9,dry,clear,clear,wavy,72.7,0.25,8.7,0,100,7.85,blue/green,0.214,0.005,0.02,5.29,0.0043,0.0043,0.0043,9,fall
+06-Dec-24,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.04773543,-78.32539667,40.4,22,dry,partial,sunny,rippled,93.9,0,8.11,0,60,5.9,blue/green,0.272,0.0064,0.02,5.21,0.0059,0.004,0.00495,12,winter
+18-Sep-24,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.0418013,-78.32518,38,19.7,dry,clear,clear,calm,97.7,0,8.26,0,80,8.3,blue/green,0.225,0.0114,0.02,5.26,0.0048,0.0038,0.0043,9,fall
+04-Jun-25,MISKWABI_LAKE,Miskwabi,MISK-WQ-01,45.05074,-78.32518,38.2,21,dry,clear,clear,wavy,37.3,0,7.89,0,60,7.45,blue/green,0.213,0.0116,0.022,5.18,0.0037,0.0043,0.004,6,spring
+11-Oct-23,MOORE_EASTMOORE,Moore,MOOR-WQ-01,44.79515,-78.80591,25.2,7.7,dry,overcast,drizzle,rippled,39.1,0,6.84,0,20,3.65,blue/green,0.254,0.0065,0.03,3.56,0.0048,0.0048,0.0048,10,fall
+24-Jun-24,MOORE_EASTMOORE,Moore,Moor_WQ_01,44.79,-78.806306,25.3,25.1,dry,clear,rain,rippled,88.2,0,7.39,0,60,4.25,blue/green,0.27,0.0142,0.02,3.84,0.0036,0.0037,0.00365,6,spring
+18-Oct-24,MOORE_EASTMOORE,Moore,MOOR-WQ-01,44.79478,-78.80653,25.5,11.5,dry,clear,clear,rippled,70.2,0,7.9,0,60,6.5,yellow/brown,0.231,0.0131,0.02,3.49,0.0055,0.0076,0.00655,10,fall
+26-May-25,MOORE_EASTMOORE,Moore,MOOR-WQ-02,44.79922,-78.79586,25,14,dry,clear,rain,calm,54.4,0,7.75,0,40,3.95,blue/green,0.282,0.00134,0.02,4.19,0.005,0.005,0.005,5,spring
+09-Jul-24,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-01,44.977884,-78.70995,31.2,26.1,dry,overcast,rain,rippled,64.8,0,8.21,0,40,4.9,blue/green,0.254,0.005,0.02,4.04,0.0036,0.0039,0.00375,7,spring
+09-Jul-24,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-02,44.99138,-78.709323,28.8,25.4,dry,partial,rain,rippled,66.1,0,8.31,0,60,3.85,blue/green,0.222,0.005,0.02,3.66,0.0035,0.0038,0.00365,7,spring
+03-Oct-24,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-01,44.977884,-78.709925,32.8,15,dry,clear,clear,rippled,49.1,0,8.04,0,40,4.8,yellow/brown,0.337,0.0107,0.02,3.14,0.0043,0.0053,0.0048,10,fall
+03-Oct-24,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-02,44.99138,-78.702393,27.1,15.1,dry,clear,clear,rippled,49.4,0,7.84,0,40,7.6,yellow/brown,0.341,0.0208,0.02,3.11,0.004,0.0047,0.00435,10,fall
+06-Jun-25,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-01,44.977884,-78.70995,34.6,21,dry,partial,clear,calm,57.9,0,7.44,0,60,5,yellow/brown,0.214,0.0103,0.053,3.54,0.0032,0.0035,0.00335,6,spring
+06-Jun-25,MOUNTAIN_HORSESHOE,Mountain,MNTN-WQ-02,44.99138,-78.709323,27.8,19,dry,partial,clear,rippled,57.1,0,7.46,0,60,4.6,yellow/brown,0.212,0.0056,0.06,3.24,0.0036,0.0043,0.00395,6,spring
+29-Jul-22,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.0409,-78.31955,11.7,21.7,dry,clear,drizzle,rippled,151.2,0.5,7.65,0,60,4.5,blue/green,0.377,0.005,0.02,3.85,0.0045,0.0045,0.0045,7,spring
+20-Sep-22,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.0409,-78.31955,9.7,21.7,damp,overcast,rain,rippled,91.8,0,8.43,0,80,4.05,blue/green,0.245,0.005,0.02,3.92,0.0026,0.0026,0.0026,9,fall
+15-Jun-23,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.04081,-78.31983,9.2,22.86666667,dry,overcast,rain,calm,88.7,0.25,8.39,0,60,5,yellow/brown,0.342,0.007,0.032,3.54,0.0044,0.0044,0.0044,6,spring
+25-Sep-23,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.0409,-78.31955,18.3,19.8,dry,clear,clear,rippled,92.3,0,8.76,0,60,5.9,blue/green,0.423,0.0058,0.028,3.44,0.0052,0.0052,0.0052,9,fall
+06-Dec-24,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.04072,-78.31904,9.8,21.8,dry,partial,sunny,rippled,126.9,0,8.65,0,90,6,yellow/brown,0.33,0.005,0.02,3.69,0.0044,0.0054,0.0049,12,winter
+18-Sep-24,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.04076,-78.31955,24.8,24.2,dry,clear,clear,calm,132.2,0,8.5,0,100,5.6,blue/green,0.41,0.0113,0.02,3.79,0.0049,0.0064,0.00565,9,fall
+04-Jun-25,MISKWABI_LAKE,Negaunee,NGAU-WQ-01,45.04072,-78.31904,11.1,28,dry,partial,clear,rippled,96.9,0,7.87,0,50,3.2,yellow/brown,0.297,0.005,0.02,3.68,0.0074,0.0095,0.00845,6,spring
+26-Jul-22,HALIBURTON_LAKE,Oblong,OBLO-WQ-04,45.17651,-78.43597,21,28,dry,partial,rain,rippled,49.1,0.25,8.24,0,20,5.1,yellow/brown,0.222,0.005,0.02,3.03,0.0027,0.0027,0.0027,7,spring
+28-Sep-22,HALIBURTON_LAKE,Oblong,OBLO-WQ-04,45.17832,78.43353,23.8,12.5,damp,overcast,rain,rippled,36.5,0.5,7.86,0,40,4.4,yellow/brown,0.166,0.005,0.02,2.94,0.0044,0.0044,0.0044,9,fall
+23-May-23,HALIBURTON_LAKE,Oblong,OBLO-WQ-01,45.17824,-78.43396,17.2,20.66666667,dry,partial,sunny,calm,31.3,0.25,7.97,0,30,4.69,yellow/brown,0.465,0.0092,0.065,2.87,0.0092,0.0092,0.0092,5,spring
+10-Jun-23,HALIBURTON_LAKE,Oblong,OBLO-WQ-01,45.17651,-78.43597,25.6,18.3,dry,partial,rain,wavy,50.9,0,7.9,0,40,3.45,blue/green,0.282,0.005,0.02,2.78,0.002,0.002,0.002,6,spring
+18-Jun-24,HALIBURTON_LAKE,Oblong,OBLO-WQ-01,45.17648,-78.43602,16,30.3,dry,clear,rain,calm,40.9,0,7.67,0,40,4.2,yellow/brown,0.234,0.005,0.02,2.58,0.0045,0.0045,0.0045,6,spring
+10-Oct-24,HALIBURTON_LAKE,Oblong,OBLO-WQ-01,45.17648,-78.43602,17.7,13.9,damp,partial,rain,rippled,46,0,7.74,0,40,4.55,yellow/brown,0.296,0.005,0.02,2.75,0.0044,0.0038,0.0041,10,fall
+16-Jun-25,HALIBURTON_LAKE,Oblong,OBLO-WQ-01,45.176947,-78.435278,21.7,21,dry,partial,calm,rippled,218,0,8.2,0,60,5.08,yellow/brown,0.222,0.0113,0.054,2.62,0.0041,0.0041,0.0041,6,spring
+08-May-22,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.97377,-78.06142,42,24,dry,partial,rain,rippled,70,0.5,7.94,0,40,7.2,yellow/brown,0.212,0.005,0.02,4.03,0.0025,0.0025,0.0025,5,spring
+08-May-22,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.95419,-78.05582,20,24,dry,partial,rain,rippled,74.1,0.5,8.12,0,40,6.4,yellow/brown,0.26,0.0074,0.02,3.61,0.0032,0.0032,0.0032,5,spring
+17-Sep-22,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.95434,-78.05534,17.3,16,damp,overcast,rain,calm,82.1,0.5,8.18,0,80,7.25,colorless,0.202,0.0058,0.02,3.96,0.0081,0.0081,0.0081,9,fall
+17-Sep-22,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.9734,-78.0619,42,17,damp,overcast,rain,rippled,75.3,0.5,8.12,0,40,7.25,colorless,0.22,0.0132,0.02,4.36,0.0021,0.0021,0.0021,9,fall
+21-May-23,PAUDASH_LAKE,Paudash,PAUD-WQ-03,44.9622,-78.06124,18,20,dry,partial,rain,rippled,63.4,0,8.08,0,40,5,colorless,0.256,0.0061,0.088,4.73,0.0048,0.0048,0.0048,5,spring
+21-May-23,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.9734,-78.0611,42,19,dry,partial,rain,calm,14.8,0,8.03,0,40,5.9,colorless,0.343,0.0096,0.04,3.92,0.005,0.005,0.005,5,spring
+21-May-23,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.954,-78.05608,20,19,dry,partial,rain,rippled,64.7,0,8.26,0,40,5.5,colorless,0.254,0.0127,0.02,4.07,0.0044,0.0044,0.0044,5,spring
+19-Sep-23,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.973,-78.061,37,18,dry,clear,dry,rippled,233,0,7.9,0,40,6.7,yellow/brown,0.23,0.005,0.02,3.98,0.0025,0.0025,0.0025,9,fall
+19-Sep-23,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.954,-78.016,17,19,dry,clear,dry,rippled,495,0,7.98,0,40,6.1,yellow/brown,0.28,0.0152,0.02,3.54,0.0027,0.0027,0.0027,9,fall
+19-Sep-23,PAUDASH_LAKE,Paudash,PAUD-WQ-03,44.961,-78.016,21.4,20,dry,clear,dry,rippled,210,0,8.08,0,40,6.5,yellow/brown,0.256,0.005,0.02,3.98,0.0024,0.0024,0.0024,9,fall
+06-Jan-24,PAUDASH_LAKE,Paudash,PAUD_WQ_01,44.9724,-78.0606,42,19,dry,clear,dry,calm,132,0,7.79,0,80,7,colorless,0.2,0.0067,0.021,4.44,0.0045,0.0042,0.00435,1,winter
+06-Jan-24,PAUDASH_LAKE,Paudash,PAUD_WQ_02,44.9541,-78.0552,20,21,dry,clear,dry,rippled,126,0,7.88,0,80,9,colorless,0.223,0.0057,0.02,3.69,0.0036,0.0032,0.0034,1,winter
+06-Jan-24,PAUDASH_LAKE,Paudash,PAUD_WQ_03,44.9618,-78.0161,18,22,dry,clear,dry,calm,122,0,7.84,0,80,7.5,colorless,0.196,0.0091,0.02,4.71,0.0034,0.0046,0.004,1,winter
+06-Jan-24,PAUDASH_LAKE,Paudash,PAUD_WQ_04,44.9765,-78.0318,8.3,21,dry,clear,dry,calm,110,0,7.65,0,80,5,yellow/brown,0.2662,0.008875,0.02525,4.2295,0.003889,0.004055,0.003972,1,winter
+06-Feb-24,PAUDASH_LAKE,Paudash,CENT_WQ_01,45.0034,-78.0403,5,21,drizzle,overcast,dry,calm,57.9,0,7.66,0,62.85714286,4.530866999,colorless,0.2662,0.008875,0.02525,4.2295,0.003889,0.004055,0.003972,2,winter
+16-Sep-24,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.9724,-78.0606,41,25,dry,clear,dry,calm,102.6,0,8.16,0,80,7,colorless,0.37,0.0067,0.02,3.78,0.0038,0.0039,0.00385,9,fall
+16-Sep-24,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.9541,-78.0552,19,26,dry,clear,dry,calm,93.3,0,6.98,0,80,7.2,colorless,0.446,0.028,0.02,5.39,0.0049,0.0046,0.00475,9,fall
+16-Sep-24,PAUDASH_LAKE,Paudash,PAUD-WQ-03,44.9618,-78.0161,18,26,dry,clear,dry,calm,134.7,0,8.62,0,80,6.75,colorless,0.377,0.0067,0.02,4.22,0.0057,0.0058,0.00575,9,fall
+06-Jun-25,PAUDASH_LAKE,Paudash,PAUD-WQ-01,44.97377,-78.06142,37,22,dry,partial,dry,rippled,67.5,0,7.93,0,80,6.5,colorless,0.22,0.005,0.036,4.63,0.0041,0.0036,0.00385,6,spring
+06-Jun-25,PAUDASH_LAKE,Paudash,PAUD-WQ-02,44.95419,-78.30601,17.7,21,dry,partial,dry,calm,295,0,7.89,0,80,7.8,colorless,0.261,0.0097,0.02,4.99,0.0044,0.0043,0.00435,6,spring
+06-Jun-25,PAUDASH_LAKE,Paudash,PAUD-WQ-03,44.96189,-78.01601,18.5,19,dry,partial,dry,rippled,323,0,8.37,0,80,6.5,colorless,0.228,0.005,0.02,3.85,0.00048,0.0044,0.00244,6,spring
+06-Jun-25,PAUDASH_LAKE,Paudash,PAUD-WQ-04,44.9765,-78.0318,8.7,22,dry,partial,dry,rippled,94.3,0,7.31,0,80,4.5,yellow/brown,0.29,0.0099,0.02,4.71,0.0052,0.0048,0.005,6,spring
+27-Jul-22,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05719,-78.44611,24.3,22,dry,partial,sunny,rippled,41.2,0.75,8.2,0,0,2.8,yellow/brown,0.46,0.005,0.02,2.42,0.005,0.005,0.005,7,spring
+09-Aug-22,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05719,-78.44611,24.8,17.9,dry,clear,dry,calm,29.6,0,8.04,0,40,3.55,yellow/brown,0.25,0.0055,0.02,2.31,0.0052,0.0052,0.0052,8,spring
+02-Nov-23,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05715,-78.44612,24.87,-2,dry,partial,windy,frozen,36.3375,0.5,7.915,0,28.75,4.81097314,yellow/brown,0.378,0.0355,0.037,2.35,0.0104,0.0104,0.0104,11,fall
+16-Jun-23,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05719,-78.44611,24.7,18,dry,partial,windy,rippled,24.8,0.5,8.02,0,20,2.775,yellow/brown,0.284,0.005,0.02,3.22,0.0042,0.0042,0.0042,6,spring
+09-Feb-23,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05741,-78.44649,25.2,20.1,dry,partial,sunny,rippled,25.2,0,7.3,0,20,3.4,yellow/brown,0.323,0.0098,0.399,2.28,0.0054,0.0054,0.0054,2,winter
+07-Jul-24,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05765,-78.44537,26.2,14,dry,partial,rain,rippled,33.4,0,7.81,0,30,3.35,yellow/brown,0.326,0.0054,0.02,3.08,0.0051,0.0065,0.0058,7,spring
+09-Jul-24,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05719,-78.44611,20.5,8.2,drizzle,overcast,rain,rippled,35.9,0,8.78,0,40,3.8,yellow/brown,0.315,0.0258,0.02,2.27,0.0047,0.0049,0.0048,7,spring
+03-Nov-25,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05765,-78.44537,26.4,4,dry,clear,clear,rippled,31.5,0,7.31,0,60,4.832541454,yellow/brown,0.51,0.0577,0.0661,1.96,0.0104,0.0096,0.01,11,fall
+21-Jun-25,DRAG_SPRUCE,Spruce,SPRU-WQ-01,45.05765,-78.44537,24.7,20,dry,partial,clear,rippled,69.1,0,7.86,0,20,2.8,yellow/brown,0.301,0.005,0.02,2.28,0.0053,0.0071,0.0062,6,spring
+08-Jun-22,STOCKING_LAKE,Stocking,STOC-WQ-01,45.16665,-78.41002,20.5,22.1,dry,partial,clear,rippled,13.3,1,7.9,0,30,4,yellow/brown,0.245,0.005,0.02,2.17,0.0031,0.0031,0.0031,6,spring
+14-Sep-22,STOCKING_LAKE,Stocking,STOC-WQ-01,45.1635,-78.4053,18.8,16.2,damp,overcast,thunderstorm,rippled,14.6,0,7.35,0,25,4.15,yellow/brown,0.186,0.0113,0.02,2.38,0.0033,0.0033,0.0033,9,fall
+15-Mar-23,STOCKING_LAKE,Stocking,STOC-WQ-01,45.28029,-78.68808,17.7,0.9,dry,clear,cold,rippled,13.4,0.194444444,8.16,20,30,4.709898101,yellow/brown,0.37,0.0564,0.044,2.51,0.0073,0.0073,0.0073,3,winter
+21-Jun-23,STOCKING_LAKE,Stocking,STOC-WQ-01,45.27649,-78.68864,18.9,26.2,dry,partial,clear,rippled,11.9,0.25,6.87,0,0,3,yellow/brown,0.068,0.0108,0.02,3.98,0.0041,0.0041,0.0041,6,spring
+10-Dec-23,STOCKING_LAKE,Stocking,STOC-WQ-01,45.2765233,-78.680964,15.5,9.6,dry,partial,clear,rippled,12.3,0.25,7.18,0,60,3.25,yellow,0.336,0.005,0.178,2.73,0.0041,0.0041,0.0041,12,winter
+17-Apr-24,STOCKING_LAKE,Stocking,STOC-WQ-01,45.2765233,-78.680964,18.2,6.4,dry,overcast,clear,wavy,16.1,0.25,8.34,0,20,2.95,yellow/brown,0.268,0.0151,0.038,2.05,0.0088,0.0052,0.007,4,winter
+25-Jun-24,STOCKING_LAKE,Stocking,STOC-WQ-01,45.275794,-78.680727,18.1,24.1,drizzle,overcast,clear,rippled,18.2,0,7.53,0,20,3.3,yellow/brown,0.312,0.005,0.02,1.87,0.0053,0.0046,0.00495,6,spring
+22-Oct-24,STOCKING_LAKE,Stocking,STOC-WQ-01,45.275794,-78.680727,23.1,21.7,dry,partial,sunny,rippled,35.7,0,8.21,0,40,3.7,yellow/brown,0.249,0.005,0.02,1.98,0.0052,0.0047,0.00495,10,fall
+03-Jul-25,STOCKING_LAKE,Stocking,STOC-WQ-01,45.275794,-78.680727,22,-8,dry,partial,snow,frozen,47.3,0,7.3,0,10,4.77051493,yellow/brown,0.238,0.0296,0.111,2.09,0.00577,0.0086,0.007185,7,spring
+19-Jun-25,STOCKING_LAKE,Stocking,STOC-WQ-01,45.2765233,-78.680964,17.4,20,drizzle,overcast,sunny,rippled,47.8,0,7.46,0,40,4.35,yellow/brown,0.24,0.0345,0.02,1.94,0.0057,0.0046,0.00515,6,spring
+15-Jul-24,HARCOURTPARK_LAKE,Straggle,STGL_WQ_01,45.119701,-78.194813,20.2,28.1,dry,overcast,rain,rippled,97,0,8.32,0,90,4.75,yellow/brown,0.366,0.0052,0.02,3.48,0.0088,0.0087,0.00875,7,spring
+15-Jul-24,HARCOURTPARK_LAKE,Straggle,STGL_WQ_02,45.115554,-78.2019502,13.5,24.6,dry,overcast,rain,rippled,97.2,0,8.24,0,90,3.75,yellow/brown,0.4,0.0089,0.02,3.47,0.0079,0.0054,0.00665,7,spring
+01-Oct-24,HARCOURTPARK_LAKE,Straggle,STGL-WQ-01,45.119701,-78.194813,17.5,19.1,dry,partial,overcast,calm,87.3,0,8.24,0,60,6.2,blue/green,0.448,0.0069,0.02,3.57,0.0065,0.0091,0.0078,10,fall
+01-Oct-24,HARCOURTPARK_LAKE,Straggle,STGL-WQ-02,45.115554,-78.2019502,12.9,17.8,dry,overcast,overcast,rippled,110.9,0,8.34,0,60,6.1,blue/green,0.413,0.0074,0.02,3.54,0.0063,0.0082,0.00725,10,fall
+03-Jul-25,HARCOURTPARK_LAKE,Straggle,STGL-WQ-01,45.119701,-78.194813,20,18,dry,clear,clear,rippled,111.5,0,8.32,0,60,3.7,yellow/brown,0.394,0.005,0.02,3.39,0.0083,0.0092,0.00875,7,spring
+03-Jul-25,HARCOURTPARK_LAKE,Straggle,STGL-WQ-02,45.115554,-78.2019502,14.8,18,dry,clear,clear,rippled,110.3,0,8.23,0,60,3.65,yellow/brown,0.429,0.005,0.02,3.29,0.008,0.0082,0.0081,7,spring
+29-Jul-22,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03901,-78.35222,13.6,21.6,drizzle,partial,clear,rippled,130,0.6,7.35,0,60,5.7,blue/green,0.258,0.0104,0.02,3.27,0.0048,0.0048,0.0048,7,spring
+20-Sep-22,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03901,-78.35222,14.3,19.3,damp,overcast,rain,rippled,81.3,0,8.29,0,80,5.05,blue/green,0.258,0.0067,0.02,3.21,0.0039,0.0039,0.0039,9,fall
+15-Jun-23,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03575,-78.35168,15.2,19.1,dry,clear,drizzle,calm,79.5,0,8.39,0,40,5.9,blue/green,0.262,0.005,0.179,3.43,0.0043,0.0043,0.0043,6,spring
+25-Sep-23,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03901,-78.35222,12.9,20.6,dry,clear,clear,rippled,81.4,0,8.52,0,80,5.15,blue/green,0.357,0.0206,0.02,2.96,0.0061,0.0061,0.0061,9,fall
+06-Dec-24,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03422,-78.35108,14.7,25.4,dry,partial,sunny,rippled,111.7,0,8.09,0,80,6.95,blue/green,0.334,0.0134,0.02,3.33,0.0053,0.0059,0.0056,12,winter
+18-Sep-24,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03901,-78.35222,15.2,19.3,dry,clear,clear,calm,116,0,8.15,0,80,6.45,blue/green,0.328,0.0245,0.02,3.36,0.0061,0.0061,0.0061,9,fall
+29-Jul-22,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,13.2,21.6,drizzle,partial,clear,rippled,130,2,7.29,0,40,7.5,blue/green,0.252,0.005,0.02,3.14,0.0165,0.0165,0.0165,7,spring
+20-Sep-22,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,17.3,19.5,damp,partial,rain,rippled,80.5,0.5,8.37,0,40,5.27,blue/green,0.212,0.005,0.02,3.22,0.004,0.004,0.004,9,fall
+14-Mar-23,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03256,-78.3474,24,-4,dry,partial,overcast,rippled,93,0.392857143,8,0,40,4.798708805,blue/green,0.38,0.0202,0.037,3.21,0.0076,0.0076,0.0076,3,winter
+15-Jun-23,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,18.75,19.1,dry,partial,rain,rippled,65.5,0.25,8.39,0,40,4.95,blue/green,0.288,0.0063,0.02,3.22,0.0048,0.0048,0.0048,6,spring
+25-Sep-23,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,13.6,18.7,dry,clear,clear,rippled,80.8,0,8.52,0,40,5.7,blue/green,0.334,0.005,0.38,2.97,0.0058,0.0058,0.0058,9,fall
+06-Dec-24,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03205,-78.34657,18.5,16.5,dry,partial,sunny,rippled,111.9,0,8,0,80,6.8,blue/green,0.339,0.005,0.02,3.18,0.0056,0.0074,0.0065,12,winter
+18-Sep-24,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,18.5,17.4,dry,clear,clear,calm,118.6,0,8.11,0,80,7.6,blue/green,0.311,0.0129,0.02,3.27,0.006,0.0072,0.0066,9,fall
+04-Jun-25,MISKWABI_LAKE,Wenona,WENO-WQ-01,45.03422,-78.35108,10.8,25,dry,partial,clear,rippled,86.1,0,7.77,0,60,5.1,blue/green,0.271,0.0093,0.02,3.39,0.0055,0.0088,0.00715,6,spring
+04-Jun-25,MISKWABI_LAKE,Wenona,WENO-WQ-02,45.03199,-78.34691,14.3,26,dry,partial,clear,rippled,87.4,0,7.68,0,100,5.1,blue/green,0.289,0.0181,0.02,3.32,0.0062,0.0064,0.0063,6,spring
