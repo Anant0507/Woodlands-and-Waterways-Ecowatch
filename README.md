@@ -81,7 +81,7 @@ Study period: 2023-2025 | Coverage: 36 lakes
 - **Kruskal-Wallis** test for differences across seasons, with effect sizes (eta squared).
 - **Dunn's post-hoc test** for pairwise seasonal comparisons after significant Kruskal-Wallis results.
 
-<img src="Poster and Report/Water Quality Bar Chart" alt="Water Quality Bar Chart" width="800">
+<img src="Poster and Report/Water Quality Bar Chart.png" alt="Water Quality Bar Chart" width="800">
 *Scaled values for each parameter by season (winter, spring, fall), supporting the Dunn's test comparisons.*
 
 ### 4. Water Quality Risk Assessment
